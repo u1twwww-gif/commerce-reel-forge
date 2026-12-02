@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img"><title>商片智造 — 把商品资料变成一批带货视频</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#141b28"/><stop offset=".58" stop-color="#10141e"/><stop offset="1" stop-color="#181f35"/></linearGradient>
+<radialGradient id="blue"><stop stop-color="#5178ff" stop-opacity=".53"/><stop offset="1" stop-color="#5178ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm"><stop stop-color="#ffd08a" stop-opacity=".9"/><stop offset="1" stop-color="#f89042" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe2a5" stop-opacity=".61"/><stop offset="1" stop-color="#ffae60" stop-opacity=".03"/></linearGradient>
+<pattern id="mesh" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#adbcf5" stroke-opacity=".082"/></pattern>
+<clipPath id="corners"><rect width="1200" height="540" rx="24"/></clipPath>
+<g id="lamp" stroke-linecap="round">
+<ellipse cy="155" rx="87" ry="13" fill="#000" opacity=".28"/>
+<path d="M42 148H-13Q-29 148-29 137V31Q-29 15-13 15H29" fill="none" stroke="#73829e" stroke-width="13"/>
+<path d="M42 145H-13Q-25 145-25 135V31Q-25 18-10 18H29" fill="none" stroke="#acb7c8" stroke-width="3"/>
+<path d="M-52 149Q-52 140-43 140H14Q23 140 23 149V155H-52Z" fill="#808c9e"/>
+<path d="M-1 39Q0 21 15 17Q27 12 50 17Q63 21 67 39Z" fill="#b7c3da"/>
+<rect x="-2" y="38" width="71" height="9" rx="4.5" fill="#ffedbb"/>
+</g>
+</defs>
+<g clip-path="url(#corners)">
+<rect width="1200" height="540" fill="url(#bg)"/>
+<rect width="1200" height="540" fill="url(#mesh)"/>
+<ellipse cx="911" cy="274" rx="450" ry="370" fill="url(#blue)"/>
+<path d="M0 465H1200M0 82H1200" stroke="#8b9ecf" stroke-opacity=".23"/>
+<path d="M14 83H0M1200 83H1186M14 466H0M1200 466H1186" stroke="#99acee" stroke-width="3"/>
+<g font-family="'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',Arial,sans-serif">
+<rect x="63" y="26" width="30" height="30" rx="8" fill="#eff3ff"/><text x="78" y="48" text-anchor="middle" font-size="19" font-weight="800" fill="#11192c">U</text>
+<text x="106" y="46" fill="#f2f5fe" font-size="14" font-weight="700" letter-spacing="2.2">COMMERCE REEL FORGE</text>
+<circle cx="1025" cy="41" r="3.5" fill="#91a8ff"/><text x="1040" y="46" fill="#b8c6ef" font-size="12" letter-spacing="1.5">WINDOWS STUDIO</text>
+<text x="65" y="144" fill="#9db2ff" font-size="15" font-weight="700" letter-spacing="3">AI 带货视频工作台</text>
+<text x="61" y="240" fill="#f3f6ff" font-size="75" font-weight="800" letter-spacing="3">商片智造</text>
+<text x="65" y="303" fill="#c6d1ed" font-size="30" font-weight="600">把商品资料变成一批带货视频</text>
+<text x="66" y="350" fill="#a3b2d2" font-size="17">分析产品与买家痛点，写出脚本和分镜，批量生成。</text>
+<rect x="64" y="386" width="101" height="32" rx="16" fill="#a9bbfc" fill-opacity=".13" stroke="#a9bbfc" stroke-opacity=".32"/>
+<rect x="176" y="386" width="100" height="32" rx="16" fill="#a9bbfc" fill-opacity=".13" stroke="#a9bbfc" stroke-opacity=".32"/>
+<rect x="287" y="386" width="110" height="32" rx="16" fill="#a9bbfc" fill-opacity=".13" stroke="#a9bbfc" stroke-opacity=".32"/>
+<g fill="#e1e8fd" font-size="14" text-anchor="middle"><text x="114" y="407">产品分析</text><text x="226" y="407">逐镜分镜</text><text x="342" y="407">批量成片</text></g>
+
+<g transform="rotate(-9 754 259)">
+ <rect x="682" y="133" width="144" height="260" rx="15" fill="#101724" stroke="#657db7"/>
+ <rect x="693" y="160" width="122" height="190" rx="7" fill="#232d45"/>
+ <path d="M699 312H810M702 322H782" stroke="#95a8cf" stroke-opacity=".35"/>
+ <use href="#lamp" transform="translate(751 186) scale(.59)" opacity=".73"/>
+ <text x="697" y="151" font-size="10" fill="#b7c5e2" letter-spacing="1.5">01 / BRIEF</text>
+ <text x="697" y="373" font-size="13" fill="#a8bce5">商品资料</text>
+</g>
+<g transform="rotate(9 1018 262)">
+ <rect x="942" y="132" width="155" height="264" rx="15" fill="#171e2c" stroke="#6e7fab"/>
+ <rect x="953" y="161" width="133" height="190" rx="7" fill="#30374e"/>
+ <ellipse cx="1018" cy="289" rx="60" ry="50" fill="url(#warm)" opacity=".46"/>
+ <use href="#lamp" transform="translate(1012 183) scale(.76)"/>
+ <path d="M974 350H1060" stroke="#eab571" stroke-opacity=".34"/>
+ <text x="958" y="151" font-size="10" fill="#d4dbf0" letter-spacing="1.5">03 / CUT</text>
+ <text x="958" y="375" font-size="13" fill="#d4dbf0">成片画面</text>
+</g>
+<g>
+ <rect x="785" y="104" width="199" height="327" rx="19" fill="#101827" stroke="#a5b7ed" stroke-width="1.3"/>
+ <rect x="799" y="138" width="171" height="242" rx="9" fill="#2c3654"/>
+ <ellipse cx="883" cy="308" rx="84" ry="66" fill="url(#warm)" opacity=".85"/>
+ <path d="M856 220H911L965 356H806Z" fill="url(#beam)"/>
+ <path d="M799 336H970" stroke="#c9b49a" stroke-opacity=".2"/>
+ <use href="#lamp" transform="translate(858 172) scale(1.05)"/>
+ <path d="M809 155V147H817 M952 147H960V155 M809 363V371H817 M952 371H960V363" fill="none" stroke="#d6e1ff" stroke-opacity=".8"/>
+ <text x="801" y="126" font-size="10" fill="#ced9f6" letter-spacing="1.6">02 / STORYBOARD</text>
+ <text x="801" y="407" font-size="15" fill="#f4f7ff" font-weight="700">逐镜分镜</text><text x="967" y="405" font-size="11" fill="#f4c68b" text-anchor="end" letter-spacing=".7">9:16</text>
+</g>
+<g fill="#aab8d5" font-size="13"><text x="66" y="505">产品分析</text><text x="163" y="505" fill="#849bff">→</text><text x="195" y="505">买家痛点</text><text x="296" y="505" fill="#849bff">→</text><text x="328" y="505">脚本分镜</text><text x="430" y="505" fill="#849bff">→</text><text x="462" y="505">批量生成</text></g>
+<text x="1136" y="505" text-anchor="end" fill="#a2b2d3" font-size="12" letter-spacing="1.4">WORKFLOW / 01–04</text>
+</g>
+</g></svg>

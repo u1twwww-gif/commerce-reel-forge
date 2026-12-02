@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="394" viewBox="0 0 1200 394" role="img"><title>演示：从夹式小台灯的资料到 3 条广告创意</title>
+<defs><linearGradient id="d" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#121a2b"/><stop offset="1" stop-color="#1c2741"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9cafd8" opacity=".19"/></pattern><clipPath id="clip"><rect width="1200" height="394" rx="22"/></clipPath></defs>
+<g clip-path="url(#clip)" font-family="'Microsoft YaHei UI','PingFang SC','Noto Sans CJK SC',Arial,sans-serif">
+<rect width="1200" height="394" fill="url(#d)"/><rect width="1200" height="394" fill="url(#dots)"/>
+<text x="45" y="48" fill="#a5b8ff" font-size="13" font-weight="700" letter-spacing="1.6">WORKFLOW EXAMPLE  /  示意案例</text><text x="45" y="91" fill="#f4f6ff" font-size="30" font-weight="700">一盏夹式小台灯，三条不同的广告素材</text>
+<g transform="translate(45 122)">
+<rect width="264" height="204" rx="14" fill="#111a2c" stroke="#788fcb" stroke-opacity=".47"/>
+<rect x="17" y="17" width="33" height="24" rx="6" fill="#adc0ff" fill-opacity=".14"/><text x="33.5" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#adc0ff">01</text>
+<text x="17" y="78" fill="#f3f6ff" font-size="23" font-weight="700">读懂商品</text>
+<text x="17" y="107" fill="#adc0ff" font-size="16" font-weight="600">把输入变成拍摄依据</text>
+<path d="M17 126H247" stroke="#7489ba" stroke-opacity=".4"/>
+<g fill="#bed0eb" font-size="14"><text x="17" y="154">产品图：夹口、灯头</text><text x="17" y="180">商品说明：夹装、可调灯头</text></g></g><g transform="translate(327 122)">
+<rect width="264" height="204" rx="14" fill="#111a2c" stroke="#788fcb" stroke-opacity=".47"/>
+<rect x="17" y="17" width="33" height="24" rx="6" fill="#adc0ff" fill-opacity=".14"/><text x="33.5" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#adc0ff">02</text>
+<text x="17" y="78" fill="#f3f6ff" font-size="23" font-weight="700">拆解痛点</text>
+<text x="17" y="107" fill="#adc0ff" font-size="16" font-weight="600">把麻烦变成镜头动作</text>
+<path d="M17 126H247" stroke="#7489ba" stroke-opacity=".4"/>
+<g fill="#bed0eb" font-size="14"><text x="17" y="154">小书桌被杂物占满</text><text x="17" y="180">翻页时书脊总落在暗处</text></g></g><g transform="translate(609 122)">
+<rect width="264" height="204" rx="14" fill="#111a2c" stroke="#788fcb" stroke-opacity=".47"/>
+<rect x="17" y="17" width="33" height="24" rx="6" fill="#adc0ff" fill-opacity=".14"/><text x="33.5" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#adc0ff">03</text>
+<text x="17" y="78" fill="#f3f6ff" font-size="23" font-weight="700">写脚本与分镜</text>
+<text x="17" y="107" fill="#adc0ff" font-size="16" font-weight="600">把动作排成因果顺序</text>
+<path d="M17 126H247" stroke="#7489ba" stroke-opacity=".4"/>
+<g fill="#bed0eb" font-size="14"><text x="17" y="154">00–03s：桌面腾不出位置</text><text x="17" y="180">03–15s：夹上、转向、照亮书页</text></g></g><g transform="translate(891 122)">
+<rect width="264" height="204" rx="14" fill="#111a2c" stroke="#788fcb" stroke-opacity=".47"/>
+<rect x="17" y="17" width="33" height="24" rx="6" fill="#f0bf84" fill-opacity=".14"/><text x="33.5" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#f0bf84">04</text>
+<text x="17" y="78" fill="#f3f6ff" font-size="23" font-weight="700">批量交付</text>
+<text x="17" y="107" fill="#f0bf84" font-size="16" font-weight="600">用不同切入点做素材对比</text>
+<path d="M17 126H247" stroke="#7489ba" stroke-opacity=".4"/>
+<g fill="#bed0eb" font-size="14"><text x="17" y="154">A：小桌面腾空间</text><text x="17" y="180">B：夜读调灯头；C：近景解压</text></g></g>
+<text x="45" y="364" fill="#a6b6d7" font-size="13">示例：从商品资料到开场、使用动作与结果镜头。</text></g></svg>
